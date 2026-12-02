@@ -66,7 +66,7 @@ async def remind(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = " ".join(args[2:])
 
     if due_ts <= time.time():
-        await update.message.reply_text("Это время уже прошло 🙂")
+        await update.message.reply_text("Это время уже прошло ")
         return
 
     with get_conn() as conn:
